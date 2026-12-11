@@ -60,7 +60,7 @@ def loadData():
          
          #display the first 5 rows
          st.dataframe(df.head(5))
-         DataFrame = Descriptive_statistics(df,i)
+        #  DataFrame = Descriptive_statistics(df,i)
         
               
          st.divider()

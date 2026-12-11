@@ -30,14 +30,22 @@ def sideBar_render():
         "font-size": "16px"
     },
     "nav-link-selected": {
-        "background-color": "#b3140a",
+        "background-color": "#880e4f",
         "color": "white"},
       "menu-title": {
         "color": "black",
         "font-size": "20px",
         "font-weight": "bold"
     },
+      
+      
+      
           })
+        
+       
+        
+        
+        
     return choose    
         
     
