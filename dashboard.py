@@ -1,12 +1,6 @@
 import streamlit as st 
-import plotly.express as px
-import pandas as pd
-import os 
 import warnings
-from sidebar_accordion_menu import sidebar_accordion_menu
-from streamlit_option_menu import option_menu
 from modules.loadData import loadData
-
 from components.sideBar import sideBar_render
 from modules.DataOverview import DataOverView
 from modules.DataCleaning import DataCleaning
