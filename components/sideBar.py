@@ -1,7 +1,7 @@
 import streamlit as st 
 from streamlit_option_menu import option_menu
 import pandas as pd 
-import plotly_express as px
+import plotly.express as px
 
 
 
